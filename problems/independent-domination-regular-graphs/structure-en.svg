@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 330" role="img" aria-labelledby="t d">
+<title id="t">A gadget and a piece of a frame (degree 4)</title>
+<desc id="d">Left: a gadget. The 3 vertices of X are joined to the 2 vertices of Y and the 2 vertices of Q, the vertices of Y are joined to each other, and each vertex of Q is joined to a port. Right: a piece of a frame. c0 is joined to pi, pi to Ai, ci to Ai and Bi, ci' to Ai and Bi', and Bi to Bi'.</desc>
+<style>
+.e{stroke:#8a949c;stroke-width:1.4}.m{stroke:#0b5a7a;stroke-width:5;stroke-linecap:round}
+.v{fill:#fbfbf9;stroke:#1d2329;stroke-width:1.8}.c{fill:#1d2329;stroke:#1d2329;stroke-width:1.8}
+text{fill:#1d2329;font:15px "Hiragino Sans","Yu Gothic UI","Noto Sans JP",Meiryo,sans-serif}.k{font-size:14px}.i{font-style:italic;font-family:"Times New Roman",Times,serif;font-size:18px}
+@media(prefers-color-scheme:dark){.e{stroke:#7d878e}.m{stroke:#7cc4e4}.v{fill:#15191c;stroke:#e6e9ea}.c{fill:#e6e9ea;stroke:#e6e9ea}text{fill:#e6e9ea}}
+</style>
+<text x="20" y="24">Gadget</text>
+<g class="e"><path d="M60 95L180 75M60 95L180 135M60 95L180 195M60 95L180 255M60 165L180 75M60 165L180 135M60 165L180 195M60 165L180 255M60 235L180 75M60 235L180 135M60 235L180 195M60 235L180 255"/></g>
+<g class="m"><path d="M180 75L180 135M180 195L255 195M180 255L255 255"/></g>
+<g class="v"><circle cx="60" cy="95" r="7"/><circle cx="60" cy="165" r="7"/><circle cx="60" cy="235" r="7"/><circle cx="180" cy="75" r="7"/><circle cx="180" cy="135" r="7"/><circle cx="180" cy="195" r="7"/><circle cx="180" cy="255" r="7"/><circle cx="255" cy="195" r="7"/><circle cx="255" cy="255" r="7"/></g>
+<text class="i" x="28" y="171">X</text><text class="i" x="196" y="111">Y</text><text class="i" x="174" y="231">Q</text><text class="k" x="230" y="230">ports</text>
+<text x="340" y="24">Piece of a frame</text>
+<g class="e"><path d="M365 165L435 165M435 165L510 130M435 165L510 200M590 75L510 130M590 75L510 200M590 255L510 130M590 255L510 200M590 75L655 60M590 75L695 105M590 255L655 270M590 255L695 225M655 60L655 270M655 60L695 225M695 105L655 270M695 105L695 225"/></g>
+<g class="v"><circle cx="435" cy="165" r="7"/><circle cx="510" cy="130" r="7"/><circle cx="510" cy="200" r="7"/><circle cx="655" cy="60" r="7"/><circle cx="695" cy="105" r="7"/><circle cx="655" cy="270" r="7"/><circle cx="695" cy="225" r="7"/></g>
+<g class="c"><rect x="358" y="158" width="14" height="14"/><rect x="583" y="68" width="14" height="14"/><rect x="583" y="248" width="14" height="14"/></g>
+<text class="i" x="356" y="148">c<tspan font-size="12" dy="4">0</tspan></text><text class="i" x="428" y="148">p<tspan font-size="12" dy="4">i</tspan></text><text class="i" x="480" y="171">A<tspan font-size="12" dy="4">i</tspan></text><text class="i" x="582" y="56">c<tspan font-size="12" dy="4">i</tspan></text><text class="i" x="582" y="286">c<tspan font-size="12" dy="4">i</tspan><tspan dy="-4">′</tspan></text><text class="i" x="690" y="72">B<tspan font-size="12" dy="4">i</tspan></text><text class="i" x="690" y="268">B<tspan font-size="12" dy="4">i</tspan><tspan dy="-4">′</tspan></text>
+<g class="v"><circle cx="30" cy="311" r="6"/></g><text class="k" x="42" y="316">port or gadget vertex</text><rect class="c" x="210" y="305" width="12" height="12"/><text class="k" x="229" y="316">check vertex</text><path class="m" d="M335 311L361 311"/><text class="k" x="370" y="316">edge of the maximal matching</text>
+</svg>

@@ -1,0 +1,6 @@
+# 下書きと確認用の画面は公開しない
+drafts/
+preview/
+__pycache__/
+*.pyc
+release/

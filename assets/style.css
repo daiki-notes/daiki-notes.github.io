@@ -1,0 +1,36 @@
+:root{--bg:#fbfbf9;--ink:#1d2329;--sub:#5b646d;--line:#dcdfdf;--link:#0b5a7a;--soft:#f0f2f1;
+--ok:#1c6b45;--mid:#7a5200;--bad:#a02c2c;color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#15191c;--ink:#e6e9ea;--sub:#a0a9b0;--line:#333b40;--link:#7cc4e4;--soft:#1f2529;--ok:#7fd0a5;--mid:#e3b968;--bad:#f09a9a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.85 "Hiragino Sans","Yu Gothic UI","Yu Gothic","Noto Sans JP",Meiryo,sans-serif}
+.wrap{max-width:46rem;margin:0 auto;padding:0 1.25rem}
+a{color:var(--link);text-underline-offset:.2em}
+a:focus-visible{outline:2px solid var(--link);outline-offset:3px}
+header.site{padding:3.5rem 0 1.5rem}
+header.site h1{font-size:1.9rem;line-height:1.35;margin:0 0 .5rem}
+header.site p{margin:.4rem 0;color:var(--sub)}
+.notice{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:.8rem 0;font-size:.92rem}
+nav.top{padding:1.5rem 0 0;font-size:.92rem}
+h2{font-size:1.25rem;line-height:1.5;margin:2.6rem 0 .7rem}
+h3{font-size:1.05rem;margin:1.8rem 0 .5rem}
+ul.list{list-style:none;margin:0;padding:0}
+ul.list li{padding:1.2rem 0;border-bottom:1px solid var(--line)}
+ul.list h3{margin:0 0 .25rem;font-size:1.12rem}
+ul.list p{margin:.25rem 0}
+.meta{color:var(--sub);font-size:.88rem}
+.st{font-weight:700}.st.ok{color:var(--ok)}.st.mid{color:var(--mid)}.st.bad{color:var(--bad)}
+.empty{padding:1.5rem 0;color:var(--sub)}
+article h1{font-size:1.7rem;line-height:1.45;margin:1.2rem 0 .6rem}
+.lead{font-size:1.05rem}
+dl.facts{display:grid;grid-template-columns:max-content 1fr;gap:.25rem 1.4rem;margin:1.5rem 0;padding:1rem 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-size:.92rem}
+dl.facts dt{color:var(--sub)}dl.facts dd{margin:0;overflow-wrap:anywhere}
+pre{background:var(--soft);padding:.9rem 1rem;overflow-x:auto;line-height:1.6;font-size:.88rem}
+code{font-family:Consolas,"Cascadia Mono",Menlo,monospace;font-size:.92em}
+:not(pre)>code{background:var(--soft);padding:.1em .3em;overflow-wrap:anywhere}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;font-size:.92rem;font-variant-numeric:tabular-nums}
+th,td{padding:.4rem .8rem;border-bottom:1px solid var(--line);text-align:left}
+.math-block{overflow-x:auto;overflow-y:hidden;margin:1rem 0}
+img{max-width:100%;height:auto}
+footer{margin:4rem 0 2.5rem;padding-top:1rem;border-top:1px solid var(--line);color:var(--sub);font-size:.88rem}
+.draft{background:var(--mid);color:var(--bg);text-align:center;padding:.35rem 1rem;font-size:.9rem}
